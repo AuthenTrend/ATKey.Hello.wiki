@@ -11,7 +11,7 @@
 ### Download Link 
 [Win10 x64 WBF v3.5.2.6 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.6/ETU801_3.5.2.6_win10_rs1_wbf_whql_x64.zip)
 
-[Win10 x32 WBF v3.5.2.6 driver]
+[Win10 x86 WBF v3.5.2.6 driver]
 (https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.6/ETU801_3.5.2.6_win10_rs1_wbf_whql_x86.zip)
 
 ***
@@ -26,5 +26,5 @@
 ### Download Link 
 [Win10 x64 WBF v3.5.2.5 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.5/ETU801_3.5.2.5_win10_rs1_wbf_whql_x64.zip)
 
-[Win10 x32 WBF v3.5.2.5 driver]
+[Win10 x86 WBF v3.5.2.5 driver]
 (https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.5/ETU801_3.5.2.5_win10_rs1_wbf_whql_x86.zip)
