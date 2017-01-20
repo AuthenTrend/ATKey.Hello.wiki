@@ -11,7 +11,7 @@ The format of the CustomerID is in the form of string as **"FCECA463-C0BD-4925-B
 
 A string comparison of the CustomerID is need for checking the correctness of the CustomerID from the 3rd Party Partner.
 
-The CustomerID will be ready by v3.5.2.8.
+The CustomerID will be ready with the WBF driver after v3.5.2.8.
 
 # WBF Driver Download
 
