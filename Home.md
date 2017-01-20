@@ -1,3 +1,13 @@
+# 3rd Party Partner support
+## CustomerID
+
+The CustomerID is field of information for 3rd Party Partner to identify the ATKey customer release to. The CustomerID will be ready once the WBF driver is installed with Windows update (WU). The CustomerID is received with the communication with ATKey product server after the WU so end-user internet availability is a MUST during the CustomerID retrieval. 
+
+The location of the CustomerID is 
+
+**HKEY_CURRENT_USER\SOFTWARE\ATKey\Enum\USB\VID_1C7A&PID_0571\FFFFFF10** where VID_1C7A&PID_0571 is VID and PID and FFFFFF10 is key code of the hello dongle. 
+
+
 # WBF Driver Download
 
 ## v3.5.2.6
