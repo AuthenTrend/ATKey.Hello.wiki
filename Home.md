@@ -24,12 +24,12 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 - [x] Update log information, and resolve wrong image log flags.
 
 ### Download Link
-[Win10 x64 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x64.zip)
+[Win10 x64 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x64.zip)
 
 [Win10 x86 WBF v3.5.2.7 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x86.zip)
+(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x86.zip)
 
-[Win7 x64 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.7/ETU801_3.5.2.7_win7_wbf_whql_x64.zip)
+[Win7 x64 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win7_wbf_whql_x64.zip)
 
 ***
 ## v3.5.2.6
