@@ -24,18 +24,15 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 - [x] Update log information, and resolve wrong image log flags.
 
 ### Download Link
-[ATKey.Hello InstallShield 3.5.2.7 4in1 driver (update on 2017/03/15)]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ATKey.Hello.InstallShield.3.5.2.7_4in1_20170315.exe)
+[ATKey.Hello InstallShield 3.5.2.7 4in1 driver (update on 2017/03/15)](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ATKey.Hello.InstallShield.3.5.2.7_4in1_20170315.exe)
 
 [Win10 x64 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x64.zip)
 
-[Win10 x86 WBF v3.5.2.7 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x86.zip)
+[Win10 x86 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win10_rs1_wbf_whql_x86.zip)
 
 [Win7 x64 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win7_wbf_whql_x64.zip)
 
-[Win7 x86 WBF v3.5.2.7 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win7_wbf_whql_x86.zip)
+[Win7 x86 WBF v3.5.2.7 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.7/ETU801_3.5.2.7_win7_wbf_whql_x86.zip)
 
 ***
 ## v3.5.2.6
@@ -49,8 +46,7 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 ### Download Link 
 [Win10 x64 WBF v3.5.2.6 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.6/ETU801_3.5.2.6_win10_rs1_wbf_whql_x64.zip)
 
-[Win10 x86 WBF v3.5.2.6 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.6/ETU801_3.5.2.6_win10_rs1_wbf_whql_x86.zip)
+[Win10 x86 WBF v3.5.2.6 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.6/ETU801_3.5.2.6_win10_rs1_wbf_whql_x86.zip)
 
 ***
 ## v3.5.2.5
@@ -63,5 +59,4 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 ### Download Link 
 [Win10 x64 WBF v3.5.2.5 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.5/ETU801_3.5.2.5_win10_rs1_wbf_whql_x64.zip)
 
-[Win10 x86 WBF v3.5.2.5 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.5/ETU801_3.5.2.5_win10_rs1_wbf_whql_x86.zip)
+[Win10 x86 WBF v3.5.2.5 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.5/ETU801_3.5.2.5_win10_rs1_wbf_whql_x86.zip)
