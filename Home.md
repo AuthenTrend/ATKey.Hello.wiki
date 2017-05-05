@@ -61,7 +61,7 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 
 [Win10 x86 WBF v3.5.2.5 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/v3.5.2.5/ETU801_3.5.2.5_win10_rs1_wbf_whql_x86.zip)
 
-### How To Make the Hello Dongle working on Win7 and Win8
+# How To Make the Hello Dongle working on Win7 and Win8
 On Win8, Win7, it’s unlikely that Win10 has direct Hello support with enroll tool. So you need to download another enroll tool to enroll your fingerprints. Besides, there are only supported WBF drivers from Windows Update (WU) for Win7 and Win10 now. 
 
 1. For Win8 users, download all in one WBF driver v3.5.2.7 and install this. (Win7 and Win10 users can just install this through WU.)
