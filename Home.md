@@ -11,7 +11,7 @@ The CustomerID is field of information for 3rd party partner to identify the ATK
 
 The location of the CustomerID is 
 
-**LOCAL_MACHINE\SOFTWARE\Egistec\USB\VID_1C7A&PID_0571\FFFFFF10** where VID_1C7A&PID_0571 is VID and PID and FFFFFF10 is key code of the hello dongle. 
+**LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_1C7A&PID_0571\FFFFFF10\Device Parameters\EgisTouchFP\** where VID_1C7A&PID_0571 is VID and PID and FFFFFF10 is key code of the hello dongle. 
 
 The format of the CustomerID is in the form of string as **"FCECA463-C0BD-4925-BE89-AD924FE74696"**. 
 
