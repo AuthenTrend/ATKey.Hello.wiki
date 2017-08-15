@@ -21,6 +21,20 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 
 # WBF Driver Download
 
+## v3.5.2.9
+
+### Release Note
+- [x] Win10 WHQL certification passed
+- [x] Including “add-on pack” to the driver.
+- [x] Including new matching algorithm.
+- [x] Including Customer ID testing.
+
+### Download Link
+[Win10_RS2 x64 WBF v3.5.2.9 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/3.5.2.9/ETU801_3.5.2.9_win10_rs2_wbf_whql_x64.zip)
+
+[Win10_RS2 x86 WBF v3.5.2.9 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/3.5.2.9/ETU801_3.5.2.9_win10_rs2_wbf_whql_x86.zip)
+
+***
 ## v3.5.2.7
 
 ### Release Note
