@@ -27,18 +27,13 @@ The CustomerID will be ready with the WBF driver after v3.5.2.8.
 - [x] Issue to fix is that after doing smart learning for times, template will be corrupted.
 
 ### Download Link
-[Win10_RS2 x64 WBF v3.5.2.10 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.10/ETU801_3.5.2.10_win10_rs2_wbf_whql_x64.zip)
+[Win10_RS2 x64 WBF v3.5.2.10 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/3.5.2.10/ETU801_3.5.2.10_win10_rs2_wbf_whql_x64.zip)
 
-[Win10_RS2 x86 WBF v3.5.2.10 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.10/ETU801_3.5.2.10_win10_rs2_wbf_whql_x86.zip)
+[Win10_RS2 x86 WBF v3.5.2.10 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/3.5.2.10/ETU801_3.5.2.10_win10_rs2_wbf_whql_x86.zip)
 
-[Win10_RS3 x64 WBF v3.5.2.10 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.10/ETU801_3.5.2.10_win10_rs3_wbf_whql_x64.zip)
+[Win10_RS3 x64 WBF v3.5.2.10 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/3.5.2.10/ETU801_3.5.2.10_win10_rs3_wbf_whql_x64.zip)
 
-[Win10_RS3 x86 WBF v3.5.2.10 driver]
-(https://github.com/AuthenTrend/ATKey.Hello/releases/download/V3.5.2.10/ETU801_3.5.2.10_win10_rs3_wbf_whql_x86.zip)
-
+[Win10_RS3 x86 WBF v3.5.2.10 driver](https://github.com/AuthenTrend/ATKey.Hello/releases/download/3.5.2.10/ETU801_3.5.2.10_win10_rs3_wbf_whql_x86.zip)
 ***
 ## v3.5.2.9
 
