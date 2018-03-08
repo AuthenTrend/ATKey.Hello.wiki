@@ -1,24 +1,3 @@
-# 3rd Party Partner support
-## 3rd Party Application using ATKey.Hello dongle
-
-If you are 3rd party partner to use the ATKey.Hello to write application. You can refer to the Open source project
-
-https://github.com/AuthenTrend/WinBioNET
-
-## CustomerID
-
-The CustomerID is field of information for 3rd party partner to identify the ATKey customer release to. The CustomerID will be ready once the WBF driver is installed with Windows update (WU). The CustomerID is received with the communication with ATKey product server after the WU so end-user internet availability is a MUST during the CustomerID retrieval. 
-
-The location of the CustomerID is 
-
-**LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\USB\VID_1C7A&PID_0571\FFFFFF10\Device Parameters\EgisTouchFP\** where VID_1C7A&PID_0571 is VID and PID and FFFFFF10 is key code of the hello dongle. 
-
-The format of the CustomerID is in the form of string as **"FCECA463-C0BD-4925-BE89-AD924FE74696"**. 
-
-A string comparison of the CustomerID is need for checking the correctness of the CustomerID from the 3rd Party Partner.
-
-The CustomerID will be ready with the WBF driver after v3.5.2.8.
-
 # WBF Driver Download
 
 ## v3.5.2.10
